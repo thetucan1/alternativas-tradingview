@@ -5,7 +5,7 @@ Plataformas de gráficos que puedes usar **sin pagar**: web, escritorio y librer
 
 ## 🌐 Ver la página con filtros y comparativa
 
-### 👉 [thetucan1.github.io/alt-tradingview](https://thetucan1.github.io/alt-tradingview/)
+### 👉 [Alternativas TradingView](https://thetucan1.github.io/alternativas-tradingview/)
 
 Se actualiza constantemente con nuevas alternativas.
 
@@ -22,10 +22,10 @@ Las marcadas con ⚠️ están en revisión.
 | [Vela by LuxAlgo](https://vela.luxalgo.com/chart) | Web | Gratis (con planes de pago) | Sí | tastytrade, Hyperliquid, Bybit, Binance +2 más | Cripto, Acciones, Futuros, Forex, Materias primas | 16 gráficos por pestaña, sincronizados por mercado y temporalidad |
 | [TakeProfit](https://takeprofit.com/) | Web | Gratis (plan Freeroll) / $20 al mes (All-In) | Limitado | Bybit, Lime Trading | Cripto, Acciones | Sin publicidad ni siquiera en el plan gratuito |
 | [GoCharting](https://gocharting.com/) | Web | Gratis / planes de pago | Sí (solo de pago) | Rithmic, Tradovate, CQG | Cripto, Acciones, Futuros, Opciones | Plan gratuito permanente, sin tarjeta de crédito |
-| [OpenMarket Chart](https://openmarket.xyz/chart) ⚠️ | Web | Por verificar | Por verificar | Por verificar | Acciones, Cripto, Futuros, Opciones, Forex, Mercados de predicción | Cubre muchos tipos de mercado en una sola pantalla, incluidos mercados de predicción |
+| [OpenMarket Chart](https://openmarket.xyz/chart) ⚠️ | Web | Por verificar | Sí | Por verificar | Acciones, Cripto, Futuros, Opciones, Forex, Mercados de predicción | Cubre muchos tipos de mercado en una sola pantalla, incluidos mercados de predicción |
 | [CoinGlass Legend](https://legend.coinglass.com/chart) ⚠️ | Web | Por verificar (CoinGlass tiene planes de pago) | Por verificar | Por verificar | Cripto | Datos de derivados que TradingView no ofrece de forma nativa |
 | [AlertaChart](https://www.alertachart.com/) ⚠️ | Web | Por verificar | Por verificar | Por verificar | Cripto | Enfoque en alertas de precio |
-| [TheFreeChart](https://thefreechart.com/chart) ⚠️ | Web | Gratis (según su nombre; por verificar) | Por verificar | Por verificar | Por verificar | Pendiente de documentar |
+| [TheFreeChart](https://thefreechart.com/chart) ⚠️ | Web | Gratis (según su nombre; por verificar) | Sí | Por verificar | Por verificar | Pendiente de documentar |
 | [Polyease Chats](https://chats.polyease.app/) ⚠️ | Web | Por verificar | Por verificar | Por verificar | Por verificar | Pendiente de documentar |
 | [Flowsurface](https://github.com/flowsurface-rs/flowsurface) | Escritorio | Gratis y open source (GPLv3) | No | Ninguna | Cripto | 100% gratis, sin cuenta ni registro |
 | [TapeSurf](https://tapesurf.com/) | Web | Freemium (planes desde 35 USD al mes) | Por verificar | Por verificar | Cripto | Libro de órdenes agregado de varios exchanges |
