@@ -1,0 +1,14 @@
+{
+  "name": "alternativas-tradingview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Directorio colaborativo de alternativas gratuitas a TradingView",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "readme": "node scripts/build-readme.mjs",
+    "links": "node scripts/check-links.mjs",
+    "dev": "python3 -m http.server 8080"
+  },
+  "engines": { "node": ">=18" }
+}

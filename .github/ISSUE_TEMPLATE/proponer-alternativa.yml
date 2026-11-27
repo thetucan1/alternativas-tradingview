@@ -1,0 +1,57 @@
+name: Proponer alternativa
+description: Sugiere una plataforma gratuita para añadir al directorio
+title: "[Alternativa] "
+labels: ["nueva-alternativa"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Enlace directo al gráfico
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Web
+        - Escritorio
+        - Librería
+        - App móvil
+    validations:
+      required: true
+  - type: textarea
+    id: ventajas
+    attributes:
+      label: Ventajas frente a TradingView
+      description: Una por línea. Sé concreto (por ejemplo, "alertas ilimitadas en el plan gratis").
+    validations:
+      required: true
+  - type: textarea
+    id: limitaciones
+    attributes:
+      label: Limitaciones
+      description: Una por línea. Lo que no tiene o lo que es de pago.
+    validations:
+      required: true
+  - type: input
+    id: mercados
+    attributes:
+      label: Mercados que cubre
+      placeholder: Cripto, acciones, forex…
+  - type: checkboxes
+    id: confirmacion
+    attributes:
+      label: Confirmación
+      options:
+        - label: Probé la herramienta y el plan gratuito funciona sin pagar
+          required: true
+        - label: No tengo un enlace de afiliado en la URL
+          required: true

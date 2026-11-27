@@ -1,0 +1,491 @@
+[
+  {
+    "id": "prorealtime-web",
+    "nombre": "ProRealTime Web",
+    "url": "https://www.prorealtime.com/es/web",
+    "tipo": "Web",
+    "precio": "Gratis",
+    "registro": "No",
+    "alertas": "Sí",
+    "paperTrading": "Sí",
+    "paperDetalle": "PaperTrading gratis y sin límite de tiempo en ProRealTime Web y Móvil.",
+    "conexiones": ["Interactive Brokers", "Saxo Bank", "IG"],
+    "conexionesNota": "IG solo ofrece CFD. Las órdenes reales llevan las comisiones del broker.",
+    "mercados": ["Acciones", "Índices", "Forex", "Cripto", "Materias primas"],
+    "tags": ["sin-anuncios", "sin-registro", "acciones", "forex", "cripto", "español"],
+    "resumen": "Plataforma de análisis técnico en el navegador, gratuita y sin anuncios. Muy buena opción si vienes de TradingView y quieres gráficos múltiples sin pagar.",
+    "ventajas": [
+      "Gratis, sin anuncios y sin necesidad de instalar nada",
+      "Hasta 10 gráficos simultáneos y hasta 25 indicadores por gráfico",
+      "Interfaz y soporte en español",
+      "Cientos de miles de instrumentos (acciones, índices, forex, cripto, materias primas)"
+    ],
+    "limitaciones": [
+      "Los datos pueden ir con retraso según el mercado",
+      "Funciones avanzadas (alertas sobre indicadores, escáner personalizado, order flow) están en el plan Completa, de pago"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "vela-luxalgo",
+    "nombre": "Vela by LuxAlgo",
+    "url": "https://vela.luxalgo.com/chart",
+    "tipo": "Web",
+    "precio": "Gratis (con planes de pago)",
+    "registro": "Sí (cuenta gratuita)",
+    "alertas": "Sí",
+    "paperTrading": "Sí",
+    "paperDetalle": "Cuenta de papel de 100.000 USD gratis (hasta 5 cuentas) con acciones y ETF, cripto, forex, oro y plata, y futuros de EE. UU.",
+    "conexiones": ["tastytrade", "Hyperliquid", "Bybit", "Binance", "Deribit", "Lighter"],
+    "conexionesNota": "Interactive Brokers, Topstep, Alpaca, Webull, Kraken y OKX, entre otros, figuran como próximos (por ahora las órdenes son de papel). Hyperliquid, Bybit, Binance y Deribit no se ofrecen en EE. UU.",
+    "mercados": ["Cripto", "Acciones", "Futuros", "Forex", "Materias primas"],
+    "tags": ["multi-grafico", "order-flow", "indicadores", "cripto", "acciones", "open-source"],
+    "resumen": "Plataforma de gráficos nueva, con plan gratuito generoso: 16 gráficos por pestaña, 66 herramientas de dibujo y la biblioteca de indicadores de LuxAlgo integrada.",
+    "ventajas": [
+      "16 gráficos por pestaña, sincronizados por mercado y temporalidad",
+      "Alertas de precio ilimitadas en el plan gratuito",
+      "800+ indicadores, incluidos los de LuxAlgo que muchos conocen de TradingView",
+      "Order flow construido con operaciones reales",
+      "El núcleo de gráficos es de código abierto (Apache-2.0)"
+    ],
+    "limitaciones": [
+      "Es una plataforma reciente (2026); puede cambiar rápido",
+      "Datos de futuros CME en vivo y webhooks requieren plan de pago",
+      "Los indicadores de LuxAlgo son gratis solo para uso personal"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "takeprofit",
+    "nombre": "TakeProfit",
+    "url": "https://takeprofit.com/",
+    "tipo": "Web",
+    "precio": "Gratis (plan Freeroll) / $20 al mes (All-In)",
+    "registro": "Sí (cuenta gratuita)",
+    "alertas": "Limitadas",
+    "paperTrading": "Limitado",
+    "paperDetalle": "Su guía menciona cuenta demo solo a través de Exness, cuya conexión no está confirmada.",
+    "conexiones": ["Bybit", "Lime Trading"],
+    "conexionesNota": "La guía de brokers también lista Binance y Exness, pero otra página los marca como «planeados». Cuentas de bybit.eu no se pueden conectar.",
+    "mercados": ["Cripto", "Acciones"],
+    "tags": ["sin-anuncios", "multi-grafico", "order-flow", "scripting", "cripto", "acciones"],
+    "resumen": "Plataforma web sin anuncios con espacios de trabajo modulares. Su plan gratuito permanente incluye footprint, TPO y delta.",
+    "ventajas": [
+      "Sin publicidad ni siquiera en el plan gratuito",
+      "Plan Freeroll permanente (sin caducidad) con footprint, TPO/Market Profile, delta y CVD",
+      "Espacios de trabajo modulares con varios gráficos y listas",
+      "Lenguaje de scripting propio (Indie, estilo Python)"
+    ],
+    "limitaciones": [
+      "En el plan gratuito las alertas son muy limitadas (reseñas hablan de 1 alerta básica)",
+      "Comunidad e indicadores públicos mucho más pequeños que TradingView"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "gocharting",
+    "nombre": "GoCharting",
+    "url": "https://gocharting.com/",
+    "tipo": "Web",
+    "precio": "Gratis / planes de pago",
+    "registro": "Sí (email)",
+    "alertas": "Por verificar",
+    "paperTrading": "Sí (solo de pago)",
+    "paperDetalle": "Trading simulado solo en el plan Premium; el plan gratuito no lo incluye.",
+    "conexiones": ["Rithmic", "Tradovate", "CQG"],
+    "conexionesNota": "Mencionados para cuentas de prop firms. El plan gratuito incluye operar desde el gráfico con brokers seleccionados, pero la página no publica la lista completa. Binance, Bybit y Coinbase figuran como fuentes de datos de mercado.",
+    "mercados": ["Cripto", "Acciones", "Futuros", "Opciones"],
+    "tags": ["order-flow", "multi-grafico", "cripto", "acciones", "replay"],
+    "resumen": "Gráficos en el navegador con herramientas de order flow (footprint, Market Profile) incluso en el plan gratuito.",
+    "ventajas": [
+      "Plan gratuito permanente, sin tarjeta de crédito",
+      "Footprint, Market Profile y Volume Profile disponibles",
+      "Más de 15 tipos de gráfico (Renko, Kagi, Point & Figure…)",
+      "Bar Replay incluido, según la propia plataforma",
+      "Datos de varios exchanges cripto"
+    ],
+    "limitaciones": [
+      "En el plan gratuito los datos de acciones de EE. UU. son de fin de día (EOD); el tiempo real es de pago",
+      "Límites en número de gráficos, indicadores y plantillas guardadas"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "openmarket",
+    "nombre": "OpenMarket Chart",
+    "url": "https://openmarket.xyz/chart",
+    "tipo": "Web",
+    "precio": "Por verificar",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "conexionesNota": "Su función Pulse permite enviar órdenes desde la misma interfaz, pero no indica con qué brokers.",
+    "mercados": ["Acciones", "Cripto", "Futuros", "Opciones", "Forex", "Mercados de predicción"],
+    "tags": ["order-flow", "cripto", "acciones", "ia", "scripting"],
+    "resumen": "Un solo lienzo para varios mercados: acciones, cripto, futuros, opciones, forex y mercados de predicción, con order flow, IA y código propio.",
+    "ventajas": [
+      "Cubre muchos tipos de mercado en una sola pantalla, incluidos mercados de predicción",
+      "Order flow y asistente de IA integrados",
+      "Permite añadir tu propio código"
+    ],
+    "limitaciones": [
+      "Requiere JavaScript y puede tardar en cargar",
+      "Ficha por completar: precios, registro y alertas"
+    ],
+    "verificado": null
+  },
+  {
+    "id": "coinglass-legend",
+    "nombre": "CoinGlass Legend",
+    "url": "https://legend.coinglass.com/chart",
+    "tipo": "Web",
+    "precio": "Por verificar (CoinGlass tiene planes de pago)",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "mercados": ["Cripto"],
+    "tags": ["derivados", "liquidaciones", "cripto", "order-flow"],
+    "resumen": "Gráficos del ecosistema CoinGlass, especializado en datos de derivados cripto: liquidaciones, open interest y funding rate.",
+    "ventajas": [
+      "Datos de derivados que TradingView no ofrece de forma nativa",
+      "Mapas y heatmaps de liquidaciones",
+      "Open interest y funding rate por exchange"
+    ],
+    "limitaciones": [
+      "Solo cripto",
+      "Parte de las funciones puede ser de pago; revisa el plan antes de depender de ellas"
+    ],
+    "verificado": null
+  },
+  {
+    "id": "alertachart",
+    "nombre": "AlertaChart",
+    "url": "https://www.alertachart.com/",
+    "tipo": "Web",
+    "precio": "Por verificar",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "mercados": ["Cripto"],
+    "tags": ["alertas", "cripto"],
+    "resumen": "Gráficos pensados para trabajar con alertas. Ficha pendiente de completar.",
+    "ventajas": [
+      "Enfoque en alertas de precio",
+      "Pendiente de documentar con más detalle"
+    ],
+    "limitaciones": [
+      "Ficha por completar: mercados, precio y límites"
+    ],
+    "verificado": null
+  },
+  {
+    "id": "thefreechart",
+    "nombre": "TheFreeChart",
+    "url": "https://thefreechart.com/chart",
+    "tipo": "Web",
+    "precio": "Gratis (según su nombre; por verificar)",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "mercados": ["Por verificar"],
+    "tags": ["por-verificar"],
+    "resumen": "Graficador web gratuito. Ficha pendiente de completar.",
+    "ventajas": [
+      "Pendiente de documentar"
+    ],
+    "limitaciones": [
+      "Ficha por completar: mercados, indicadores y límites"
+    ],
+    "verificado": null
+  },
+  {
+    "id": "polyease-chats",
+    "nombre": "Polyease Chats",
+    "url": "https://chats.polyease.app/",
+    "tipo": "Web",
+    "precio": "Por verificar",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "mercados": ["Por verificar"],
+    "tags": ["por-verificar"],
+    "resumen": "Herramienta de gráficos en la web. Ficha pendiente de completar.",
+    "ventajas": [
+      "Pendiente de documentar"
+    ],
+    "limitaciones": [
+      "Ficha por completar: mercados, indicadores y límites"
+    ],
+    "verificado": null
+  },
+  {
+    "id": "flowsurface",
+    "nombre": "Flowsurface",
+    "url": "https://github.com/flowsurface-rs/flowsurface",
+    "tipo": "Escritorio",
+    "precio": "Gratis y open source (GPLv3)",
+    "registro": "No",
+    "alertas": "No",
+    "paperTrading": "No",
+    "conexiones": [],
+    "conexionesNota": "Es una herramienta de visualización: no envía órdenes.",
+    "mercados": ["Cripto"],
+    "tags": ["open-source", "order-flow", "sin-registro", "cripto", "escritorio"],
+    "resumen": "Aplicación de escritorio de código abierto para ver order flow cripto: heatmap, footprint y velas, con datos directos de los exchanges.",
+    "ventajas": [
+      "100% gratis, sin cuenta ni registro",
+      "Heatmap del libro de órdenes, footprint, velas y Time & Sales",
+      "Datos directos de Binance, Bybit, Hyperliquid y OKX, sin intermediarios",
+      "Binarios para Windows, macOS y Linux"
+    ],
+    "limitaciones": [
+      "Es una aplicación experimental",
+      "Solo cripto y solo escritorio",
+      "Sin alertas ni sistema de scripting"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "tapesurf",
+    "nombre": "TapeSurf",
+    "url": "https://tapesurf.com/",
+    "tipo": "Web",
+    "precio": "Freemium (planes desde 35 USD al mes)",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "conexionesNota": "Se presenta como herramienta de análisis. Usa datos de Binance, Coinbase, Kraken, Bybit y OKX, pero no documenta envío de órdenes.",
+    "mercados": ["Cripto"],
+    "tags": ["order-flow", "derivados", "liquidaciones", "cripto"],
+    "resumen": "Estación de order flow para cripto: heatmap del libro de órdenes, feed de liquidaciones, footprint y seguimiento de ballenas.",
+    "ventajas": [
+      "Libro de órdenes agregado de varios exchanges",
+      "Heatmap de liquidez y feed de liquidaciones",
+      "Versión gratuita con funciones limitadas"
+    ],
+    "limitaciones": [
+      "Lo más potente está en los planes de pago",
+      "Solo cripto"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "bookmap",
+    "nombre": "Bookmap",
+    "url": "https://bookmap.com/en/crypto",
+    "tipo": "Escritorio",
+    "precio": "Plan gratuito para cripto / complementos de pago",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Sí",
+    "paperDetalle": "Simulación con Virtual Exchange y Replay; algunas conexiones ofrecen demo (por ejemplo, Rithmic con 14 días de prueba).",
+    "conexiones": ["Rithmic", "CQG", "Tradovate", "TradeStation", "Interactive Brokers", "Binance", "Bybit", "OKX", "Deribit", "Kraken"],
+    "conexionesNota": "NinjaTrader aparece como fuente de datos. En cripto, la mayoría de los exchanges listados permiten operar. Según su documentación, el paquete gratuito no incluye datos ni servicio de broker.",
+    "mercados": ["Cripto", "Acciones", "Futuros"],
+    "tags": ["order-flow", "cripto", "escritorio"],
+    "resumen": "Referente en visualización de liquidez con su heatmap del libro de órdenes; ofrece una versión gratuita para cripto.",
+    "ventajas": [
+      "Heatmap del libro de órdenes muy completo",
+      "Plan gratuito con datos cripto en vivo",
+      "Multibook: libro de órdenes consolidado de varios exchanges"
+    ],
+    "limitaciones": [
+      "En el plan gratuito, datos de acciones y futuros con retraso",
+      "Funciones avanzadas y complementos son de pago",
+      "Curva de aprendizaje alta"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "koyfin",
+    "nombre": "Koyfin",
+    "url": "https://www.koyfin.com/",
+    "tipo": "Web",
+    "precio": "Gratis (plan permanente) / desde 39 USD al mes",
+    "registro": "Sí (cuenta gratuita)",
+    "alertas": "Por verificar",
+    "paperTrading": "No",
+    "conexiones": [],
+    "conexionesNota": "Es una plataforma de investigación y gráficos, sin ejecución de órdenes.",
+    "mercados": ["Acciones", "ETF", "Macro"],
+    "tags": ["acciones", "fundamentales", "macro", "screener"],
+    "resumen": "Plataforma de investigación y gráficos orientada a inversores: gráficos técnicos y fundamentales, tableros macro y screener.",
+    "ventajas": [
+      "Plan gratuito permanente con gráficos avanzados y tableros de mercado y macro",
+      "Gráficos de datos fundamentales y de valoración",
+      "Cobertura global de acciones"
+    ],
+    "limitaciones": [
+      "El plan gratuito limita listas (2), pantallas (2) y años de datos financieros (2)",
+      "Menos orientado a trading intradía y cripto"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "finviz",
+    "nombre": "Finviz",
+    "url": "https://finviz.com/",
+    "tipo": "Web",
+    "precio": "Gratis / Elite desde unos 25-40 USD al mes",
+    "registro": "No",
+    "alertas": "Limitadas",
+    "paperTrading": "Por verificar",
+    "mercados": ["Acciones"],
+    "tags": ["acciones", "screener", "sin-registro"],
+    "resumen": "Un screener de acciones de EE. UU. con mapas de mercado y gráficos rápidos. Ideal para filtrar candidatos antes de analizarlos a fondo.",
+    "ventajas": [
+      "Screener y mapas de mercado muy rápidos y visuales",
+      "Se puede usar gratis sin cuenta"
+    ],
+    "limitaciones": [
+      "Cotizaciones con 1 minuto de retraso en el plan gratuito",
+      "Gráficos más básicos que los de TradingView",
+      "Solo mercado de EE. UU."
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "stockcharts",
+    "nombre": "StockCharts",
+    "url": "https://stockcharts.com/",
+    "tipo": "Web",
+    "precio": "Gratis (limitado) / desde 19,95 USD al mes",
+    "registro": "No",
+    "alertas": "Limitadas",
+    "paperTrading": "Por verificar",
+    "mercados": ["Acciones", "ETF"],
+    "tags": ["acciones", "analisis-clasico", "educacion"],
+    "resumen": "Gráficos de análisis técnico clásico y mucho contenido educativo. El plan gratuito sirve para consultas puntuales.",
+    "ventajas": [
+      "Gráficos de análisis técnico clásico muy claros",
+      "Abundante contenido educativo"
+    ],
+    "limitaciones": [
+      "En el plan gratuito, datos con retraso y sin gráficos intradía",
+      "Gran parte de las herramientas avanzadas es de pago"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "charted-market",
+    "nombre": "Charted Market",
+    "url": "https://charted.market/",
+    "tipo": "Web",
+    "precio": "Gratis",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Por verificar",
+    "mercados": ["Acciones"],
+    "tags": ["acciones", "screener", "indicadores"],
+    "resumen": "Gráficos y análisis técnico gratuitos para acciones, con muchos indicadores y listas para filtrar valores.",
+    "ventajas": [
+      "Se presenta como 100% gratuito",
+      "Más de 180 indicadores técnicos",
+      "Más de 100 métricas de amplitud de mercado y listas para screener"
+    ],
+    "limitaciones": [
+      "Proyecto pequeño y reciente",
+      "Datos y cobertura por verificar antes de depender de él"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "metatrader-5",
+    "nombre": "MetaTrader 5",
+    "url": "https://www.metatrader5.com/",
+    "tipo": "Escritorio",
+    "precio": "Gratis (operar en vivo requiere un broker)",
+    "registro": "Depende del broker",
+    "alertas": "Sí",
+    "paperTrading": "Sí",
+    "paperDetalle": "Se practica con una cuenta demo del broker.",
+    "conexiones": ["Cualquier broker compatible con MT5"],
+    "conexionesNota": "La lista depende de cada broker (forex y CFD sobre todo).",
+    "mercados": ["Forex", "Futuros", "Acciones", "CFD"],
+    "tags": ["forex", "escritorio", "scripting", "backtesting"],
+    "resumen": "Plataforma clásica de forex y CFD, gratuita para descargar, con backtesting y robots (Expert Advisors).",
+    "ventajas": [
+      "Gratis para descargar y usar con cualquier broker compatible",
+      "Backtesting y trading automatizado",
+      "Alertas sin límite de cantidad en el plan gratuito, según comparativas"
+    ],
+    "limitaciones": [
+      "Interfaz menos moderna",
+      "Para operar en vivo necesitas una cuenta con un broker que la soporte"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "investing-com",
+    "nombre": "Investing.com",
+    "url": "https://www.investing.com/charts/",
+    "tipo": "Web",
+    "precio": "Gratis / planes Pro",
+    "registro": "No",
+    "alertas": "Limitadas",
+    "paperTrading": "Por verificar",
+    "mercados": ["Acciones", "Cripto", "Forex", "Materias primas"],
+    "tags": ["acciones", "forex", "cripto", "noticias", "sin-registro", "español"],
+    "resumen": "Portal financiero con gráficos, noticias y calendario económico. Útil para consultar rápido y estar al tanto de lo fundamental.",
+    "ventajas": [
+      "Muy amplio: acciones, cripto, forex y materias primas",
+      "Calendario económico y noticias en el mismo sitio",
+      "Disponible en español"
+    ],
+    "limitaciones": [
+      "Mucha publicidad en la versión gratuita",
+      "Gráficos menos potentes para análisis técnico detallado"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "lightweight-charts",
+    "nombre": "Lightweight Charts",
+    "url": "https://github.com/tradingview/lightweight-charts",
+    "tipo": "Librería",
+    "precio": "Gratis y open source",
+    "registro": "No",
+    "alertas": "No",
+    "paperTrading": "No",
+    "conexiones": [],
+    "conexionesNota": "Es una librería: tú decides de dónde vienen los datos y si añades órdenes.",
+    "mercados": ["Cualquiera (tú pones los datos)"],
+    "tags": ["open-source", "desarrolladores", "libreria"],
+    "resumen": "La librería de gráficos de código abierto del propio TradingView, para construir tus gráficos en tu web o app.",
+    "ventajas": [
+      "Muy ligera y rápida",
+      "Se instala con npm install lightweight-charts",
+      "Ideal para montar tu propio graficador con tus datos"
+    ],
+    "limitaciones": [
+      "Es una librería, no una plataforma lista para usar",
+      "Sin alertas ni herramientas de dibujo avanzadas incluidas"
+    ],
+    "verificado": "2026-11-27"
+  },
+  {
+    "id": "vela-engine",
+    "nombre": "Vela (motor open source)",
+    "url": "https://github.com/LuxAlgo/Vela",
+    "tipo": "Librería",
+    "precio": "Gratis y open source (Apache-2.0)",
+    "registro": "No",
+    "alertas": "Por verificar",
+    "paperTrading": "No",
+    "conexiones": [],
+    "conexionesNota": "Es una librería: tú decides de dónde vienen los datos y si añades órdenes.",
+    "mercados": ["Cualquiera (tú pones los datos)"],
+    "tags": ["open-source", "desarrolladores", "libreria", "indicadores"],
+    "resumen": "El motor de gráficos que usa Vela, publicado como código abierto: gráficos, indicadores, herramientas de dibujo y espacio multigráfico para tu propio proyecto.",
+    "ventajas": [
+      "Licencia Apache-2.0, uso comercial permitido",
+      "Incluye espacio de trabajo con varios gráficos, indicadores y herramientas de dibujo",
+      "Se instala con npm install @luxalgo/vela"
+    ],
+    "limitaciones": [
+      "Es una librería: requiere programar para usarla",
+      "Las compilaciones oficiales incluyen la atribución a LuxAlgo"
+    ],
+    "verificado": "2026-11-27"
+  }
+]

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alternativas gratis a TradingView</title>
+  <meta name="description" content="Directorio de alternativas gratuitas a TradingView: plataformas web, apps de escritorio y librerías open source, con sus ventajas y limitaciones.">
+  <meta property="og:title" content="Alternativas gratis a TradingView">
+  <meta property="og:description" content="Compara plataformas de gráficos gratuitas: ventajas, límites y para quién sirve cada una.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M6 22l6-7 5 4 9-11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Directorio colaborativo</p>
+      <h1>Alternativas gratis a TradingView</h1>
+      <p class="lead">Plataformas de gráficos que puedes usar sin pagar. Cada una con sus ventajas y sus límites, para que elijas la que encaja con tu forma de operar.</p>
+      <div class="hero-links">
+        <a class="btn" href="#directorio">Ver alternativas</a>
+        <a class="btn ghost" href="#contribuir">Proponer una</a>
+        <a class="btn ghost" id="repo-link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="directorio" aria-labelledby="t-dir">
+      <h2 id="t-dir">Directorio</h2>
+
+      <div class="controls">
+        <label class="search">
+          <span class="sr-only">Buscar</span>
+          <input id="q" type="search" placeholder="Buscar por nombre, mercado o característica…" autocomplete="off">
+        </label>
+        <div class="selects">
+          <label>Tipo
+            <select id="f-tipo"><option value="">Todos</option></select>
+          </label>
+          <label>Mercado
+            <select id="f-mercado"><option value="">Todos</option></select>
+          </label>
+          <label>Conecta con
+            <select id="f-broker"><option value="">Cualquiera</option></select>
+          </label>
+        </div>
+      </div>
+
+      <div class="toggles">
+        <label class="check"><input type="checkbox" id="f-paper"> Con paper trading</label>
+        <label class="check"><input type="checkbox" id="f-conecta"> Conecta con brokers o exchanges</label>
+      </div>
+
+      <div id="chips" class="chips" role="group" aria-label="Filtrar por etiqueta"></div>
+      <p id="count" class="count" aria-live="polite"></p>
+
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>No hay alternativas con esos filtros. Prueba quitando alguna etiqueta.</p>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <section id="comparativa" aria-labelledby="t-comp">
+      <h2 id="t-comp">Comparativa rápida</h2>
+      <p class="muted">Se actualiza con los filtros de arriba. «Por verificar» significa que todavía no hemos confirmado ese dato.</p>
+      <div class="table-wrap">
+        <table id="tabla">
+          <thead>
+            <tr>
+              <th>Nombre</th><th>Tipo</th><th>Precio</th><th>Registro</th><th>Alertas</th><th>Paper trading</th><th>Conecta con</th><th>Mercados</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contribuir" aria-labelledby="t-con">
+      <h2 id="t-con">Cómo contribuir</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>¿Conoces otra alternativa?</h3>
+          <p>Abre un <em>Issue</em> con la plantilla «Proponer alternativa» o, si te animas, un <em>Pull Request</em> añadiendo un bloque a <code>data/alternativas.json</code>.</p>
+        </div>
+        <div class="box">
+          <h3>¿Algún dato está desactualizado?</h3>
+          <p>Estas herramientas cambian sus planes seguido. Si ves un error, avísanos o corrígelo directamente en el JSON.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>Aviso:</strong> este proyecto es informativo y no constituye asesoría financiera ni recomendación de inversión. No tiene afiliación con ninguna de las herramientas listadas. Los nombres y marcas pertenecen a sus respectivos dueños. Precios y límites pueden cambiar: verifica siempre en el sitio oficial.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
