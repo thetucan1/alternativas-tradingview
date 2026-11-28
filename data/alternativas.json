@@ -39,18 +39,20 @@
     "conexiones": ["tastytrade", "Hyperliquid", "Bybit", "Binance", "Deribit", "Lighter"],
     "conexionesNota": "Interactive Brokers, Topstep, Alpaca, Webull, Kraken y OKX, entre otros, figuran como próximos (por ahora las órdenes son de papel). Hyperliquid, Bybit, Binance y Deribit no se ofrecen en EE. UU.",
     "mercados": ["Cripto", "Acciones", "Futuros", "Forex", "Materias primas"],
-    "tags": ["multi-grafico", "order-flow", "indicadores", "cripto", "acciones", "open-source"],
+    "tags": ["multi-grafico", "order-flow", "indicadores", "replay", "cripto", "acciones", "open-source"],
     "resumen": "Plataforma de gráficos nueva, con plan gratuito generoso: 16 gráficos por pestaña, 66 herramientas de dibujo y la biblioteca de indicadores de LuxAlgo integrada.",
     "ventajas": [
       "16 gráficos por pestaña, sincronizados por mercado y temporalidad",
-      "Alertas de precio ilimitadas en el plan gratuito",
+      "66 herramientas de dibujo; indicadores y dibujos sin límite",
+      "Alertas de precio ilimitadas y 5 alertas personalizadas en el plan gratuito",
       "800+ indicadores, incluidos los de LuxAlgo que muchos conocen de TradingView",
-      "Order flow construido con operaciones reales",
+      "Order flow construido con operaciones reales, replay y 10 espacios de trabajo guardados",
       "El núcleo de gráficos es de código abierto (Apache-2.0)"
     ],
     "limitaciones": [
       "Es una plataforma reciente (2026); puede cambiar rápido",
-      "Datos de futuros CME en vivo y webhooks requieren plan de pago",
+      "Plan gratuito: 5.000 velas históricas y order flow con 1 día de historial",
+      "Datos de futuros CME en vivo, validación avanzada con IA y webhooks requieren plan de pago",
       "Los indicadores de LuxAlgo son gratis solo para uso personal"
     ],
     "verificado": "2026-11-27"
@@ -62,7 +64,7 @@
     "tipo": "Web",
     "precio": "Gratis (plan Freeroll) / $20 al mes (All-In)",
     "registro": "Sí (cuenta gratuita)",
-    "alertas": "Limitadas",
+    "alertas": "Sí (200 de precio y 5 de indicadores)",
     "paperTrading": "Limitado",
     "paperDetalle": "Su guía menciona cuenta demo solo a través de Exness, cuya conexión no está confirmada.",
     "conexiones": ["Bybit", "Lime Trading"],
@@ -72,15 +74,48 @@
     "resumen": "Plataforma web sin anuncios con espacios de trabajo modulares. Su plan gratuito permanente incluye footprint, TPO y delta.",
     "ventajas": [
       "Sin publicidad ni siquiera en el plan gratuito",
-      "Plan Freeroll permanente (sin caducidad) con footprint, TPO/Market Profile, delta y CVD",
-      "Espacios de trabajo modulares con varios gráficos y listas",
-      "Lenguaje de scripting propio (Indie, estilo Python)"
+      "Plan Freeroll permanente con footprint, TPO/Market Profile, delta y CVD",
+      "200 alertas de precio, 5 de indicadores y compatibilidad con webhooks",
+      "Lenguaje de scripting propio (Indie, estilo Python), scripts guardados ilimitados y backtesting",
+      "Cuota gratuita de IA (5 USD cada 30 días), con opción de usar tu propia clave de API, y compatibilidad con MCP",
+      "Widgets ilimitados y velas de segundos y de ticks"
     ],
     "limitaciones": [
-      "En el plan gratuito las alertas son muy limitadas (reseñas hablan de 1 alerta básica)",
+      "Plan gratuito: 2 indicadores por gráfico, 2 espacios de trabajo guardados y 5.000 velas históricas",
       "Comunidad e indicadores públicos mucho más pequeños que TradingView"
     ],
     "verificado": "2026-11-27"
+  },
+  {
+    "id": "freecharting",
+    "nombre": "FreeCharting",
+    "url": "https://www.freecharting.com/",
+    "tipo": "Web",
+    "precio": "Gratis, sin plan de pago",
+    "registro": "No",
+    "alertas": "Sí",
+    "paperTrading": "Sí",
+    "paperDetalle": "Cuenta de práctica en el navegador con órdenes de mercado, límite y stop, más replay de barras. Las órdenes de papel solo se ejecutan con la pestaña abierta.",
+    "conexiones": ["Alpaca", "OANDA", "OKX", "Tradier", "DXtrade", "Gemini", "HTX"],
+    "conexionesNota": "Permite enviar órdenes reales desde el gráfico, siempre con confirmación. La página habla de 12 o 13 brokers y exchanges según la sección; aquí van los que menciona por nombre. DXtrade, Gemini y HTX no aceptan cambios de stop o take-profit hechos desde otros sitios web.",
+    "mercados": ["Cripto", "Acciones", "ETF", "Forex"],
+    "tags": ["sin-registro", "multi-grafico", "scripting", "backtesting", "replay", "cripto", "acciones", "forex"],
+    "resumen": "Graficador en el navegador, gratis y sin cuenta, con 84 indicadores, 81 herramientas de dibujo y hasta 16 gráficos a la vez.",
+    "ventajas": [
+      "Sin cuenta y sin plan de pago: todo es gratis",
+      "84 indicadores sin límite de uso simultáneo y 81 herramientas de dibujo",
+      "Hasta 16 gráficos a la vez, 17 tipos de gráfico y temporalidades desde 1 segundo",
+      "Paper trading con replay de barras y envío de órdenes reales a brokers desde el gráfico",
+      "Indicadores y estrategias en JavaScript, con backtesting y optimizador",
+      "Alertas de precio, de indicadores y sobre dibujos"
+    ],
+    "limitaciones": [
+      "Acciones, ETF y forex requieren una clave de API gratuita de un proveedor de datos, con límites de peticiones",
+      "Los datos pueden tener retraso o imprecisiones, porque vienen de terceros",
+      "Diseños, dibujos y scripts se guardan en el navegador: no pasan a otro dispositivo sin copia de seguridad",
+      "Sin opciones ni trading automático; las alertas de cripto se revisan cada 30 segundos solo con el sitio abierto"
+    ],
+    "verificado": "2026-11-28"
   },
   {
     "id": "gocharting",
@@ -96,17 +131,19 @@
     "conexionesNota": "Mencionados para cuentas de prop firms. El plan gratuito incluye operar desde el gráfico con brokers seleccionados, pero la página no publica la lista completa. Binance, Bybit y Coinbase figuran como fuentes de datos de mercado.",
     "mercados": ["Cripto", "Acciones", "Futuros", "Opciones"],
     "tags": ["order-flow", "multi-grafico", "cripto", "acciones", "replay"],
-    "resumen": "Gráficos en el navegador con herramientas de order flow (footprint, Market Profile) incluso en el plan gratuito.",
+    "resumen": "Gráficos en el navegador con más de 90 herramientas de dibujo, replay intradía y Volume Profile y Market Profile básicos en el plan gratuito.",
     "ventajas": [
       "Plan gratuito permanente, sin tarjeta de crédito",
-      "Footprint, Market Profile y Volume Profile disponibles",
+      "Más de 90 herramientas de dibujo y 30 diseños guardados",
+      "Indicadores estándar ilimitados y replay intradía",
+      "Volume Profile y Market Profile básicos",
       "Más de 15 tipos de gráfico (Renko, Kagi, Point & Figure…)",
-      "Bar Replay incluido, según la propia plataforma",
       "Datos de varios exchanges cripto"
     ],
     "limitaciones": [
-      "En el plan gratuito los datos de acciones de EE. UU. son de fin de día (EOD); el tiempo real es de pago",
-      "Límites en número de gráficos, indicadores y plantillas guardadas"
+      "Plan gratuito: 2 gráficos por pestaña, 9.000 velas históricas y 1 indicador personalizado (Lipi)",
+      "Footprint, CVD y order flow por ticks dependen del mercado y del plan: revísalo antes de contar con ellos",
+      "Los datos de acciones de EE. UU. son de fin de día (EOD); el tiempo real es de pago"
     ],
     "verificado": "2026-11-27"
   },
@@ -119,19 +156,23 @@
     "registro": "Sí (para usar el paper trading)",
     "alertas": "Por verificar",
     "paperTrading": "Sí",
-    "paperDetalle": "Tiene paper trading; hay que registrarse para usarlo (confirmado por el autor del directorio).",
-    "conexionesNota": "Su función Pulse permite enviar órdenes desde la misma interfaz, pero no indica con qué brokers.",
+    "paperDetalle": "Trading simulado con 100.000 USD para empezar, que se puede reiniciar cuando quieras. Hay que registrarse para usarlo.",
+    "conexiones": ["Tradovate", "NinjaTrader", "Rithmic", "cTrader", "Hyperliquid", "Binance", "Bybit", "Deribit", "Lighter", "Polymarket"],
+    "conexionesNota": "Se vinculan desde la propia plataforma. Tradovate / NinjaTrader y Rithmic: ES, NQ y demás contratos CME desde los gráficos. cTrader: forex y CFD en la cuenta del broker. Cripto: Hyperliquid (perpetuos y spot), Binance Futures (USD-M), Bybit (perpetuos lineales), Deribit (perpetuos USDC) y Lighter (cripto, acciones y FX). Mercados de predicción: Polymarket, para comprar y vender participaciones de Sí y No desde cualquier gráfico de Polymarket. La lista puede tener más opciones.",
     "mercados": ["Acciones", "Cripto", "Futuros", "Opciones", "Forex", "Mercados de predicción"],
     "tags": ["order-flow", "cripto", "acciones", "ia", "scripting"],
     "resumen": "Un solo lienzo para varios mercados: acciones, cripto, futuros, opciones, forex y mercados de predicción, con order flow, IA y código propio.",
     "ventajas": [
       "Cubre muchos tipos de mercado en una sola pantalla, incluidos mercados de predicción",
+      "Paper trading de 100.000 USD reiniciable",
+      "Conecta con Tradovate / NinjaTrader, Rithmic, cTrader, varios exchanges cripto y Polymarket",
       "Order flow y asistente de IA integrados",
       "Permite añadir tu propio código"
     ],
     "limitaciones": [
       "Requiere JavaScript y puede tardar en cargar",
-      "Ficha por completar: precios, registro y alertas"
+      "Hay que registrarse para usar el paper trading",
+      "Ficha por completar: precio y alertas"
     ],
     "verificado": null
   },
@@ -159,25 +200,60 @@
     "verificado": null
   },
   {
+    "id": "fortress-charts",
+    "nombre": "Fortress Charts",
+    "url": "https://fortresscharts.com/",
+    "tipo": "Web",
+    "precio": "Gratis (plan Pro anunciado como «próximamente»)",
+    "registro": "Parcial (BTC y ETH sin cuenta; el resto, con cuenta gratuita)",
+    "alertas": "Sí",
+    "paperTrading": "Limitado",
+    "paperDetalle": "Registra las señales de IA como operaciones de papel y tiene un juego para operar gráficos pasados con dinero simulado. No describe una cuenta de práctica para tus propias órdenes.",
+    "conexionesNota": "No describe conexión a brokers ni exchanges para operar; solo lee datos públicos de mercado de Binance, Bybit y MEXC.",
+    "mercados": ["Cripto", "Forex", "Materias primas"],
+    "tags": ["liquidaciones", "derivados", "order-flow", "replay", "ia", "cripto"],
+    "resumen": "Plataforma cripto gratuita en el navegador, centrada en mapas de calor de liquidaciones, order flow y señales de IA.",
+    "ventajas": [
+      "Mapas de calor de liquidaciones, con puntos de liquidación reportados por Binance y Bybit",
+      "Más de 600 perpetuos de Binance, Bybit y MEXC, además de EUR/USD, GBP/USD, USD/JPY, oro, plata, WTI y Brent",
+      "Order flow, footprint y replay de barras",
+      "Más de 80 herramientas de dibujo",
+      "Alertas de precio y de nivel, y avisos cuando el escáner encuentra un setup"
+    ],
+    "limitaciones": [
+      "Los mapas de calor son estimaciones basadas en open interest y flujo de órdenes",
+      "Multi-gráfico, screener y alertas sobre liquidaciones serán del plan Pro, que todavía no está disponible",
+      "Dibujos y ajustes se guardan en el navegador; la sincronización entre dispositivos está pendiente",
+      "Las señales de IA son operaciones de papel con una muestra pequeña"
+    ],
+    "verificado": "2026-11-28"
+  },
+  {
     "id": "alertachart",
     "nombre": "AlertaChart",
     "url": "https://www.alertachart.com/",
     "tipo": "Web",
-    "precio": "Por verificar",
+    "precio": "Gratis (con planes de pago)",
     "registro": "Por verificar",
-    "alertas": "Por verificar",
+    "alertas": "Sí",
     "paperTrading": "Por verificar",
-    "mercados": ["Cripto"],
-    "tags": ["alertas", "cripto"],
-    "resumen": "Gráficos pensados para trabajar con alertas. Ficha pendiente de completar.",
+    "mercados": ["Cripto", "Acciones", "Forex", "Índices", "Futuros"],
+    "tags": ["alertas", "scripting", "cripto", "acciones", "forex"],
+    "resumen": "Plataforma de gráficos web y móvil centrada en alertas de precio, con cripto, acciones y forex, más de 90 herramientas de dibujo y lenguaje propio (AlertaScript).",
     "ventajas": [
-      "Enfoque en alertas de precio",
-      "Pendiente de documentar con más detalle"
+      "Alertas de precio desde el gráfico (clic derecho o campana junto al precio), con aviso una vez o cada vez",
+      "Más de 90 herramientas de dibujo y AlertaScript para indicadores y estrategias",
+      "Cripto spot y perpetuos de varios exchanges (Binance, Bybit, OKX, Coinbase, Hyperliquid)",
+      "Gráficos de cripto y de acciones y forex de EE. UU. gratis",
+      "Apps para iPhone, iPad y Android; iniciar sesión sincroniza tus datos con el móvil"
     ],
     "limitaciones": [
-      "Ficha por completar: mercados, precio y límites"
+      "Multi-gráfico desde el plan Starter (de pago); hasta 16 gráficos en Elite",
+      "Acciones y forex en tiempo real requieren el plan Trader; en el gratuito se actualizan una vez por segundo",
+      "Las herramientas de order flow son de pago y los niveles del mapa de liquidaciones son estimaciones",
+      "Falta confirmar si exige registro y si tiene paper trading"
     ],
-    "verificado": null
+    "verificado": "2026-11-28"
   },
   {
     "id": "thefreechart",
@@ -297,6 +373,118 @@
       "Curva de aprendizaje alta"
     ],
     "verificado": "2026-11-27"
+  },
+  {
+    "id": "ninjatrader",
+    "nombre": "NinjaTrader",
+    "url": "https://ninjatrader.com/",
+    "tipo": "Escritorio",
+    "precio": "Gratis (plataforma y simulador); datos en vivo y trading real tienen costo",
+    "registro": "Sí (cuenta gratuita, sin depósito mínimo)",
+    "alertas": "Por verificar",
+    "paperTrading": "Sí",
+    "paperDetalle": "Simulador gratis, sin límite de tiempo y sin depósito mínimo. Datos en vivo gratis durante 14 días; después, datos con retraso, una suscripción o una cuenta con fondos.",
+    "conexionesNota": "Se usa con la cuenta de futuros de NinjaTrader; no verifiqué su lista completa de conexiones. OpenMarket sí permite vincular Tradovate / NinjaTrader para operar desde sus gráficos.",
+    "mercados": ["Futuros"],
+    "tags": ["futuros", "escritorio", "backtesting", "replay"],
+    "resumen": "Plataforma de futuros de EE. UU. con simulador gratuito, gráficos avanzados y motor de backtesting, sin depósito mínimo.",
+    "ventajas": [
+      "Plataforma y simulador gratis, sin límite de tiempo ni depósito mínimo",
+      "Gráficos avanzados y más de 100 indicadores",
+      "Motor de backtesting de estrategias",
+      "Market Replay con datos tick de hasta 90 días y un feed simulado para practicar"
+    ],
+    "limitaciones": [
+      "Los datos en vivo son gratis solo 14 días; después, retraso o suscripción",
+      "Las tarifas de datos de la bolsa (CME), las comisiones del trading real y las funciones avanzadas de order flow se revisan aparte",
+      "Enfocada en futuros de EE. UU."
+    ],
+    "verificado": "2026-11-28"
+  },
+  {
+    "id": "ctrader",
+    "nombre": "cTrader",
+    "url": "https://ctrader.com/",
+    "tipo": "Escritorio",
+    "precio": "Se usa a través de un broker compatible (hay cuentas demo)",
+    "registro": "Sí (cTrader ID y cuenta con un broker)",
+    "alertas": "Por verificar",
+    "paperTrading": "Sí",
+    "paperDetalle": "Cuenta demo del broker. Los cBots en la nube que corren en demo se detienen a los 7 días.",
+    "conexiones": ["Brokers compatibles con cTrader"],
+    "conexionesNota": "Los instrumentos, datos y condiciones dependen del broker. OpenMarket y Quantower permiten vincular cuentas cTrader para operar desde sus gráficos.",
+    "mercados": ["Forex", "CFD"],
+    "tags": ["forex", "escritorio", "scripting", "backtesting"],
+    "resumen": "Plataforma de forex y CFD para web, móvil, Windows y Mac, pensada para el trading automático con cBots.",
+    "ventajas": [
+      "Disponible en web, móvil, Windows y Mac, con un solo cTrader ID para varios brokers",
+      "cBots propios o de la tienda, con backtesting y optimización de estrategias",
+      "Los cBots en la nube siguen corriendo con tu dispositivo apagado",
+      "Desarrollo en C# / Python e indicadores personalizados"
+    ],
+    "limitaciones": [
+      "Hace falta una cuenta con un broker compatible; no es un servicio independiente",
+      "Los servicios de cTrader Ltd no están disponibles para ciudadanos ni residentes de EE. UU.",
+      "Los indicadores personalizados no funcionan en los gráficos del móvil"
+    ],
+    "verificado": "2026-11-28"
+  },
+  {
+    "id": "atas",
+    "nombre": "ATAS",
+    "url": "https://atas.net/",
+    "tipo": "Escritorio",
+    "precio": "Gratis (plan Start, 0 €, sin tarjeta) / desde 19,95 € al mes (Plus)",
+    "registro": "Por verificar",
+    "alertas": "Por verificar",
+    "paperTrading": "Sí",
+    "paperDetalle": "Gestión de órdenes en cuenta demo y desde el gráfico; en cuenta real, el plan gratuito solo opera cripto.",
+    "conexiones": ["Exchanges cripto (1 a la vez)"],
+    "conexionesNota": "El plan gratuito incluye una conexión activa a un exchange cripto con datos en tiempo real. No verifiqué qué exchanges soporta.",
+    "mercados": ["Cripto", "Futuros"],
+    "tags": ["order-flow", "escritorio", "futuros", "cripto"],
+    "resumen": "Plataforma de order flow para escritorio; su plan Start es gratis y permanente, con footprint, delta y Market Profile.",
+    "ventajas": [
+      "Plan Start gratis y permanente, sin tarjeta",
+      "Footprint / cluster, Cumulative Delta, Market Profile / TPO y DOM",
+      "Datos cripto en tiempo real con una conexión a un exchange",
+      "Heatmap, Smart DOM, Smart Tape y diario de trading"
+    ],
+    "limitaciones": [
+      "Datos de futuros con 15 minutos de retraso; sin datos de acciones en tiempo real",
+      "Plan gratuito: 3 indicadores por gráfico y 2 instrumentos a la vez",
+      "Sin Market Replay, API ni editor de scripts; sin gráficos Range, Renko, Volume, Delta ni Tick",
+      "El trading en cuenta real es solo de cripto"
+    ],
+    "verificado": "2026-11-28"
+  },
+  {
+    "id": "quantower",
+    "nombre": "Quantower",
+    "url": "https://www.quantower.com/",
+    "tipo": "Escritorio",
+    "precio": "Gratis (plan básico) / licencias de pago",
+    "registro": "Por verificar",
+    "alertas": "Sí",
+    "paperTrading": "Sí (solo de pago)",
+    "paperDetalle": "El panel Trading Simulator forma parte de la licencia Advanced Features, de pago. Su guía menciona una conexión simulada integrada, pero no queda claro si el plan gratuito la incluye.",
+    "conexiones": ["Rithmic", "CQG", "Interactive Brokers", "Alpaca", "Tradier", "Binance", "Bybit", "OKX", "Hyperliquid", "Deribit", "cTrader", "OANDA", "FXCM"],
+    "conexionesNota": "El plan gratuito permite una conexión activa a la vez. También lista cuentas de prop firms (Apex, Bulenox, Lucid Trading, Tradeify) vía Rithmic o dxFeed, y feeds de datos (dxFeed, IQFeed, Polygon.io).",
+    "mercados": ["Futuros", "Acciones", "Cripto", "Forex"],
+    "tags": ["escritorio", "order-flow", "futuros", "cripto", "acciones", "forex"],
+    "resumen": "Plataforma de escritorio neutral en brokers, orientada a futuros y a la información del libro de órdenes, con un plan gratuito de una conexión.",
+    "ventajas": [
+      "Conecta con muchos brokers y exchanges, incluidos Rithmic, CQG, Interactive Brokers y varios exchanges cripto",
+      "Más de 40 herramientas de dibujo y análisis, y gráficos de ticks",
+      "DOM Trader, Time & Sales y alertas de gráficos",
+      "API para desarrollo"
+    ],
+    "limitaciones": [
+      "Plan gratuito: una sola conexión activa y 2 indicadores más 1 overlay por gráfico",
+      "Solo funciona en Windows (en Mac, con máquina virtual y sin garantía de estabilidad)",
+      "El simulador de trading es de pago"
+    ],
+    "verificado": "2026-11-28"
   },
   {
     "id": "koyfin",
